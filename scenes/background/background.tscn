@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://cyqs6mhmiflcu"]
+
+[ext_resource type="Texture2D" uid="uid://d2xo35kjq5b7n" path="res://assets/textures/flame_04.png" id="1_iheb5"]
+[ext_resource type="Texture2D" uid="uid://c44w35d14f6sf" path="res://assets/textures/StarDot.png" id="2_pesyb"]
+
+[sub_resource type="Gradient" id="Gradient_rx5nc"]
+colors = PackedColorArray(0.8627451, 0.28235295, 0.5921569, 0.50980395, 0.23137255, 0.28235295, 0.5921569, 0.627451)
+
+[sub_resource type="Gradient" id="Gradient_iheb5"]
+colors = PackedColorArray(0.7176471, 0.88235295, 0.7921569, 1, 0.7176471, 0.56078434, 0.7294118, 1)
+
+[sub_resource type="Gradient" id="Gradient_pesyb"]
+colors = PackedColorArray(0.7921569, 0.8901961, 0.29411766, 1, 0.8745098, 0.36862746, 0.19607843, 1)
+
+[node name="Background" type="Node2D" unique_id=1816166616]
+
+[node name="Fog" type="CPUParticles2D" parent="." unique_id=1972392851]
+position = Vector2(668, -592)
+amount = 12
+texture = ExtResource("1_iheb5")
+lifetime = 90.0
+preprocess = 60.0
+emission_shape = 3
+emission_rect_extents = Vector2(400, 1)
+direction = Vector2(0, 1)
+spread = 10.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 25.0
+initial_velocity_max = 40.0
+angular_velocity_min = -3.0
+angular_velocity_max = 3.0
+scale_amount_min = 2.0
+scale_amount_max = 3.0
+color_initial_ramp = SubResource("Gradient_rx5nc")
+
+[node name="Stars" type="CPUParticles2D" parent="." unique_id=369669497]
+position = Vector2(720, -540)
+amount = 512
+texture = ExtResource("2_pesyb")
+lifetime = 90.0
+preprocess = 60.0
+emission_shape = 3
+emission_rect_extents = Vector2(720, 540)
+direction = Vector2(0, 1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 50.0
+initial_velocity_max = 70.0
+scale_amount_min = 0.4
+scale_amount_max = 0.6
+color_initial_ramp = SubResource("Gradient_iheb5")
+
+[node name="Stars2" type="CPUParticles2D" parent="." unique_id=105898327]
+position = Vector2(720, -540)
+amount = 256
+texture = ExtResource("2_pesyb")
+lifetime = 60.0
+preprocess = 60.0
+emission_shape = 3
+emission_rect_extents = Vector2(720, 540)
+direction = Vector2(0, 1)
+spread = 2.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 100.0
+initial_velocity_max = 120.0
+scale_amount_min = 0.7
+scale_amount_max = 0.9
+color_initial_ramp = SubResource("Gradient_pesyb")

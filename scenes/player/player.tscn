@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c4l87jfqs05wy"]
+
+[ext_resource type="Texture2D" uid="uid://y6tk7g15n0kw" path="res://assets/images/player.png" id="1_8afob"]
+[ext_resource type="PackedScene" uid="uid://c7i0eboql17p3" path="res://scenes/player_thrust/player_thrust.tscn" id="1_gmlin"]
+[ext_resource type="PackedScene" uid="uid://jsleh5tne6e6" path="res://components/movements/player_movement.tscn" id="2_dovo2"]
+
+[node name="Player" type="Node2D" unique_id=1253707706]
+
+[node name="PlayerThrust" parent="." unique_id=2066873491 instance=ExtResource("1_gmlin")]
+position = Vector2(-44, 14)
+
+[node name="PlayerThrust2" parent="." unique_id=806225264 instance=ExtResource("1_gmlin")]
+position = Vector2(44, 14)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=123094655]
+texture = ExtResource("1_8afob")
+
+[node name="PlayerMovement" parent="." unique_id=1130648016 instance=ExtResource("2_dovo2")]
+speed = 400.0

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c7i0eboql17p3"]
+
+[ext_resource type="Texture2D" uid="uid://bkdyygvheb3kc" path="res://assets/textures/ParticleDot16.png" id="1_pivro"]
+
+[sub_resource type="Curve" id="Curve_joxib"]
+_data = [Vector2(0.0072115436, 0.984127), 0.0, 0.0, 0, 0, Vector2(0.65144235, 0.75132275), 0.0, 0.0, 0, 0, Vector2(0.9927885, 0.005290985), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_pivro"]
+offsets = PackedFloat32Array(0, 0.8038674, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="Gradient_p5yrq"]
+colors = PackedColorArray(0, 0.79607844, 0.75686276, 1, 1, 1, 1, 1)
+
+[node name="PlayerThrust" type="CPUParticles2D" unique_id=2066873491]
+amount = 108
+texture = ExtResource("1_pivro")
+lifetime = 0.6
+lifetime_randomness = 0.77
+emission_shape = 2
+emission_sphere_radius = 6.0
+direction = Vector2(0, 1)
+spread = 5.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 100.0
+initial_velocity_max = 130.0
+scale_amount_min = 0.7
+scale_amount_max = 1.4
+scale_amount_curve = SubResource("Curve_joxib")
+color_ramp = SubResource("Gradient_pivro")
+color_initial_ramp = SubResource("Gradient_p5yrq")

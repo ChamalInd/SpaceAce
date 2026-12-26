@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bv70m5gqvlb3q"]
+
+[ext_resource type="Script" uid="uid://qtcb6gnpqw25" path="res://scenes/poolable/test_poolable.gd" id="1_hc5rf"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_rc4ay"]
+font_size = 24
+
+[node name="TestPoolable" type="Node2D" unique_id=506027465]
+script = ExtResource("1_hc5rf")
+
+[node name="Label" type="Label" parent="." unique_id=951098076]
+offset_left = -34.0
+offset_top = -15.0
+offset_right = 33.0
+offset_bottom = 16.0
+text = "000"
+label_settings = SubResource("LabelSettings_rc4ay")
+
+[node name="Timer" type="Timer" parent="." unique_id=383020489]
+wait_time = 2.0
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

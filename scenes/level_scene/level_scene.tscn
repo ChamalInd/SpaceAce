@@ -1,3 +1,14 @@
 [gd_scene format=3 uid="uid://cwbtsiqk5h56r"]
 
+[ext_resource type="PackedScene" uid="uid://c4l87jfqs05wy" path="res://scenes/player/player.tscn" id="1_58fpa"]
+[ext_resource type="PackedScene" uid="uid://cyqs6mhmiflcu" path="res://scenes/background/background.tscn" id="2_mhoea"]
+[ext_resource type="PackedScene" uid="uid://ces6q37wwbm12" path="res://scenes/object_container/object_container.tscn" id="3_dyfst"]
+
 [node name="LevelScene" type="Node" unique_id=1150981941]
+
+[node name="Background" parent="." unique_id=1816166616 instance=ExtResource("2_mhoea")]
+
+[node name="Player" parent="." unique_id=1253707706 instance=ExtResource("1_58fpa")]
+position = Vector2(391, 268)
+
+[node name="ObjectContainer" parent="." unique_id=1067009169 instance=ExtResource("3_dyfst")]

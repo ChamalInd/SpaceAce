@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ces6q37wwbm12"]
+
+[ext_resource type="Script" uid="uid://6838mi14hvv4" path="res://scenes/object_container/object_container.gd" id="1_wl56t"]
+[ext_resource type="PackedScene" uid="uid://bv70m5gqvlb3q" path="res://scenes/poolable/test_poolable.tscn" id="2_1uk8o"]
+
+[node name="ObjectContainer" type="Node" unique_id=1067009169]
+script = ExtResource("1_wl56t")
+test_scene = ExtResource("2_1uk8o")
