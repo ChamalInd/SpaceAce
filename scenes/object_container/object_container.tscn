@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ces6q37wwbm12"]
 
 [ext_resource type="Script" uid="uid://6838mi14hvv4" path="res://scenes/object_container/object_container.gd" id="1_wl56t"]
-[ext_resource type="PackedScene" uid="uid://crnysp5180pgb" path="res://scenes/projectiles/enemy_bomb.tscn" id="2_1uk8o"]
+[ext_resource type="PackedScene" uid="uid://c5hi6ghfvow56" path="res://scenes/powerups/power_up.tscn" id="2_1uk8o"]
 
 [node name="ObjectContainer" type="Node" unique_id=1067009169]
 script = ExtResource("1_wl56t")

@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://c5hi6ghfvow56"]
+
+[ext_resource type="Script" uid="uid://bjsvrpg42j280" path="res://scenes/powerups/power_up.gd" id="1_3864p"]
+[ext_resource type="Texture2D" uid="uid://j2sfm0cjty4o" path="res://assets/textures/light_03.png" id="1_irwil"]
+[ext_resource type="PackedScene" uid="uid://bcb3mi1xg1ltf" path="res://components/movements/mover.tscn" id="2_01xxy"]
+[ext_resource type="Texture2D" uid="uid://kgx6b0dbviac" path="res://assets/textures/MagicSmall.png" id="4_sei4p"]
+
+[sub_resource type="Curve" id="Curve_3864p"]
+_data = [Vector2(0.0072115436, 0.013227463), 0.0, 0.0, 0, 0, Vector2(0.30769232, 0.9920635), 0.0, 0.0, 0, 0, Vector2(1, 0.0026454926), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_sei4p"]
+colors = PackedColorArray(0.32899374, 0.7990494, 0.50076187, 1, 0.80232346, 0.90268844, 0.82214266, 1)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sei4p"]
+radius = 46.010868
+
+[node name="PowerUp" type="Node2D" unique_id=1968218444]
+script = ExtResource("1_3864p")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=829569036]
+self_modulate = Color(0.1764706, 0.7647059, 0.27450982, 1)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_irwil")
+
+[node name="Mover" parent="." unique_id=435197796 instance=ExtResource("2_01xxy")]
+speed = 100.0
+rotation_speed_degrees = 15.0
+direction = Vector2(0, 1)
+
+[node name="LifeTimer" type="Timer" parent="." unique_id=196794115]
+wait_time = 10.0
+one_shot = true
+
+[node name="Effects" type="CPUParticles2D" parent="." unique_id=1492066820]
+amount = 128
+texture = ExtResource("4_sei4p")
+lifetime = 2.5
+preprocess = 1.0
+randomness = 0.63
+lifetime_randomness = 0.67
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 20.0
+initial_velocity_max = 40.0
+orbit_velocity_min = 0.2
+orbit_velocity_max = 0.3
+scale_amount_min = 0.5
+scale_amount_max = 1.2
+scale_amount_curve = SubResource("Curve_3864p")
+color_initial_ramp = SubResource("Gradient_sei4p")
+
+[node name="Detection" type="Area2D" parent="." unique_id=2140228656]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Detection" unique_id=944606600]
+shape = SubResource("CircleShape2D_sei4p")
+
+[connection signal="timeout" from="LifeTimer" to="." method="_on_life_timer_timeout"]
+[connection signal="area_entered" from="Detection" to="." method="_on_detection_area_entered"]

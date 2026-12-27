@@ -6,6 +6,10 @@ extends PathFollow2D
 
 @export var speed: float = 100.0
 @export var explosion_scene: PackedScene
+@export var powerup_scene: PackedScene
+@export var powerup_chance: float = 25.0
+@export var missile_scene: PackedScene
+@export var missile_chance: float = 100.0
 
 
 func _physics_process(delta: float) -> void:
@@ -19,8 +23,16 @@ func _on_hit_box_hit(damage: int) -> void:
 	health_bar.take_damage(damage)
 
 
+func create_random_change_scene(scene: PackedScene, chance: float) -> void:
+	if scene and randf() < chance:
+		SignalHub.emit_spawn_scene(global_position, scene)
+
+
 func _on_health_bar_died() -> void:
 	SignalHub.emit_spawn_scene(global_position, explosion_scene)
+	
+	create_random_change_scene(powerup_scene, powerup_chance)
+	create_random_change_scene(missile_scene, missile_chance)
 	
 	var tween: Tween = create_tween()
 	tween.tween_property(sprite_2d, "modulate", Color.RED, 0.25)

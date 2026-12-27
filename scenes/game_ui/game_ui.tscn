@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://b6kul3csf45eb" path="res://scenes/game_ui/game_ui.gd" id="1_najyh"]
 [ext_resource type="PackedScene" uid="uid://c0tyu33p6nvcx" path="res://components/health_bar/health_bar.tscn" id="1_sq0em"]
 [ext_resource type="AudioStream" uid="uid://8lukbk3modqu" path="res://assets/sounds/830558__universfield__dark-80s-sci-fi-atmosphere.mp3" id="2_1i64n"]
+[ext_resource type="AudioStream" uid="uid://ch6owf4tamodf" path="res://assets/sounds/Powerup2.mp3" id="4_2cwxn"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_sq0em"]
 font_size = 42
@@ -45,6 +46,10 @@ vertical_alignment = 1
 [node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=60109148]
 stream = ExtResource("2_1i64n")
 autoplay = true
+parameters/looping = false
+
+[node name="BoostSound" type="AudioStreamPlayer2D" parent="." unique_id=1387353932]
+stream = ExtResource("4_2cwxn")
 parameters/looping = false
 
 [connection signal="died" from="MarginContainer/HealthBar" to="." method="_on_health_bar_died"]

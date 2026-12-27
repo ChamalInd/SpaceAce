@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dsnj34u8byfbt" path="res://scenes/enemies/enemy_base.gd" id="1_qty17"]
 [ext_resource type="PackedScene" uid="uid://dgx7t3xswyom5" path="res://components/shooter/shooter.tscn" id="2_pkqou"]
 [ext_resource type="PackedScene" uid="uid://cdlou8vl1tj66" path="res://scenes/explosions/enemy_ship_explosion.tscn" id="2_xdb20"]
+[ext_resource type="PackedScene" uid="uid://c5hi6ghfvow56" path="res://scenes/powerups/power_up.tscn" id="3_evjv1"]
 [ext_resource type="PackedScene" uid="uid://da8cjaogqe01v" path="res://components/hitbox/hit_box.tscn" id="3_satqt"]
 [ext_resource type="PackedScene" uid="uid://c0tyu33p6nvcx" path="res://components/health_bar/health_bar.tscn" id="4_qa0nx"]
 
@@ -11,6 +12,7 @@ rotates = false
 loop = false
 script = ExtResource("1_qty17")
 explosion_scene = ExtResource("2_xdb20")
+powerup_scene = ExtResource("3_evjv1")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1256591901]
 
