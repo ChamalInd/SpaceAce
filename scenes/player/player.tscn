@@ -3,6 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://y6tk7g15n0kw" path="res://assets/images/player.png" id="1_8afob"]
 [ext_resource type="PackedScene" uid="uid://c7i0eboql17p3" path="res://scenes/player_thrust/player_thrust.tscn" id="1_gmlin"]
 [ext_resource type="PackedScene" uid="uid://jsleh5tne6e6" path="res://components/movements/player_movement.tscn" id="2_dovo2"]
+[ext_resource type="PackedScene" uid="uid://drijkfy5gl2mb" path="res://components/shooter/manual_shooter.tscn" id="4_p47bc"]
+[ext_resource type="PackedScene" uid="uid://cjx3tj7257yhu" path="res://scenes/projectiles/player_laser.tscn" id="5_75vfm"]
 
 [node name="Player" type="Node2D" unique_id=1253707706 groups=["player"]]
 
@@ -17,3 +19,7 @@ texture = ExtResource("1_8afob")
 
 [node name="PlayerMovement" parent="." unique_id=1130648016 instance=ExtResource("2_dovo2")]
 speed = 400.0
+
+[node name="ManualShooter" parent="." unique_id=1605691610 instance=ExtResource("4_p47bc")]
+position = Vector2(0, -58)
+projectile_scene = ExtResource("5_75vfm")
