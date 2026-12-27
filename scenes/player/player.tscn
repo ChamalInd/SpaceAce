@@ -5,6 +5,10 @@
 [ext_resource type="PackedScene" uid="uid://jsleh5tne6e6" path="res://components/movements/player_movement.tscn" id="2_dovo2"]
 [ext_resource type="PackedScene" uid="uid://drijkfy5gl2mb" path="res://components/shooter/manual_shooter.tscn" id="4_p47bc"]
 [ext_resource type="PackedScene" uid="uid://cjx3tj7257yhu" path="res://scenes/projectiles/player_laser.tscn" id="5_75vfm"]
+[ext_resource type="PackedScene" uid="uid://da8cjaogqe01v" path="res://components/hitbox/hit_box.tscn" id="6_75vfm"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ycddr"]
+radius = 45.0
 
 [node name="Player" type="Node2D" unique_id=1253707706 groups=["player"]]
 
@@ -23,3 +27,7 @@ speed = 400.0
 [node name="ManualShooter" parent="." unique_id=1605691610 instance=ExtResource("4_p47bc")]
 position = Vector2(0, -58)
 projectile_scene = ExtResource("5_75vfm")
+
+[node name="HitBox" parent="." unique_id=2120052725 instance=ExtResource("6_75vfm")]
+collision_mask = 10
+collision_shape = SubResource("CircleShape2D_ycddr")

@@ -4,16 +4,26 @@
 [ext_resource type="Texture2D" uid="uid://be7s4athj7eho" path="res://assets/images/HomingMissile.png" id="2_hx33d"]
 [ext_resource type="PackedScene" uid="uid://c2kiogcu2bs7h" path="res://components/movements/homing_mover.tscn" id="3_efk5c"]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_iqxfk"]
+radius = 22.0
+height = 70.0
+
 [node name="HomingMissle" unique_id=1064329247 instance=ExtResource("1_3ty55")]
 
 [node name="Sprite2D" parent="." index="0" unique_id=1538788593]
 rotation = 1.5707964
-scale = Vector2(0.8, 0.8)
+scale = Vector2(0.6, 0.6)
 texture = ExtResource("2_hx33d")
 
 [node name="ScreenNotifier" parent="." index="1" unique_id=1752647220]
-rect = Rect2(-52, -42, 104, 82)
+rect = Rect2(-43, -33, 83, 66)
 
 [node name="HomingMover" parent="." index="3" unique_id=581589041 instance=ExtResource("3_efk5c")]
 speed = 150.0
 rotation_speed_degrees = 90.0
+
+[node name="HitBox" parent="." index="4" unique_id=2120052725]
+rotation = 1.5707964
+collision_layer = 24
+collision_mask = 5
+collision_shape = SubResource("CapsuleShape2D_iqxfk")

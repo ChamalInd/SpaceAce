@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://8fvgv4yhhmvj"]
 
 [ext_resource type="Script" uid="uid://byj2ic6sxey4c" path="res://scenes/projectiles/base_projectiles.gd" id="1_l21e5"]
+[ext_resource type="PackedScene" uid="uid://da8cjaogqe01v" path="res://components/hitbox/hit_box.tscn" id="2_8doye"]
 
 [node name="BaseProjectiles" type="Node2D" unique_id=1064329247]
 script = ExtResource("1_l21e5")
@@ -13,5 +14,8 @@ script = ExtResource("1_l21e5")
 wait_time = 15.0
 one_shot = true
 
+[node name="HitBox" parent="." unique_id=2120052725 instance=ExtResource("2_8doye")]
+
 [connection signal="screen_exited" from="ScreenNotifier" to="." method="_on_screen_exited"]
 [connection signal="timeout" from="LifeTimer" to="." method="_on_life_timer_timeout"]
+[connection signal="died" from="HitBox" to="." method="_on_hit_box_died"]

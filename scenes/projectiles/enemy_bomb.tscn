@@ -4,6 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://ccm4gp4ggbf2k" path="res://assets/images/Bomb.png" id="2_rglfq"]
 [ext_resource type="PackedScene" uid="uid://doiv5o61uy8h2" path="res://components/movements/targeted_mover.tscn" id="3_02nvc"]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_ycddr"]
+radius = 28.0
+
 [node name="EnemyBomb" unique_id=1064329247 instance=ExtResource("1_4dppq")]
 
 [node name="Sprite2D" parent="." index="0" unique_id=1538788593]
@@ -15,3 +18,9 @@ rect = Rect2(-23, -36, 46, 75)
 
 [node name="TargetedMover" parent="." index="3" unique_id=769387932 instance=ExtResource("3_02nvc")]
 speed = 100.0
+
+[node name="HitBox" parent="." index="4" unique_id=2120052725]
+position = Vector2(0, 12)
+collision_layer = 24
+collision_mask = 5
+collision_shape = SubResource("CircleShape2D_ycddr")
