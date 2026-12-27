@@ -21,3 +21,9 @@ launch_sound = ExtResource("4_t2dte")
 
 [node name="HitBox" parent="." index="2" unique_id=2120052725]
 collision_shape = SubResource("CircleShape2D_0tms7")
+
+[node name="HealthBar" parent="." index="3" unique_id=1162855233]
+offset_left = -50.0
+offset_top = -80.0
+offset_right = 50.0
+offset_bottom = -74.0

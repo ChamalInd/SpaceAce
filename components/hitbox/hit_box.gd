@@ -10,10 +10,11 @@ extends Area2D
 		if is_node_ready():
 			apply_shape()
 @export var max_collisions: int = 1
+@export var damage_dealt: int = 15
 
 
 signal died(collided_with: Area2D)
-
+signal hit(damage: int)
 
 var _collisions_left: int = 0
 
@@ -32,6 +33,8 @@ func reset() -> void:
 
 
 func _on_area_entered(area: Area2D) -> void:
+	if area is HitBox: hit.emit(area.damage_dealt)
+	
 	_collisions_left -= 1
 	if _collisions_left <= 0:
 		print(get_parent().name, " died")

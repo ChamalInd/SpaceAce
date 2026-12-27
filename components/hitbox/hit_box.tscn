@@ -4,7 +4,6 @@
 
 [node name="HitBox" type="Area2D" unique_id=2120052725]
 script = ExtResource("1_ycddr")
-max_collisions = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=299281283]
 
