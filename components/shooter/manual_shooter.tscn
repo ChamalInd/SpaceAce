@@ -4,3 +4,6 @@
 
 [node name="ManualShooter" type="Node2D" unique_id=1605691610]
 script = ExtResource("1_hxtyf")
+
+[node name="Sound" type="AudioStreamPlayer2D" parent="." unique_id=1322880482]
+volume_db = -20.0

@@ -23,7 +23,7 @@ rect = Rect2(-43, -33, 83, 66)
 
 [node name="HomingMover" parent="." index="3" unique_id=581589041 instance=ExtResource("3_efk5c")]
 speed = 150.0
-rotation_speed_degrees = 90.0
+rotation_speed_degrees = 60.0
 
 [node name="HitBox" parent="." index="4" unique_id=2120052725]
 rotation = 1.5707964

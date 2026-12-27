@@ -10,8 +10,10 @@
 radius = 60.0
 
 [node name="EnemyVee" unique_id=1838408001 instance=ExtResource("1_8ertw")]
+speed = 200.0
 powerup_chance = 10.0
 missile_scene = ExtResource("3_106jv")
+missile_chance = 20.0
 points = 15
 
 [node name="Sprite2D" parent="." index="0" unique_id=1256591901]
@@ -27,7 +29,6 @@ launch_sound = ExtResource("4_106jv")
 
 [node name="HitBox" parent="." index="2" unique_id=2120052725]
 collision_shape = SubResource("CircleShape2D_iqxfk")
-invincible_time = 0.0
 
 [node name="HealthBar" parent="." index="3" unique_id=1162855233]
 offset_left = -50.0

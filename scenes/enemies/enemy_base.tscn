@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://c0tyu33p6nvcx" path="res://components/health_bar/health_bar.tscn" id="4_qa0nx"]
 
 [node name="EnemyBase" type="PathFollow2D" unique_id=1838408001]
+z_index = 5
 rotates = false
 loop = false
 script = ExtResource("1_qty17")

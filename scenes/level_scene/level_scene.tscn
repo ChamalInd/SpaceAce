@@ -13,6 +13,7 @@
 [node name="Background" parent="." unique_id=1816166616 instance=ExtResource("2_mhoea")]
 
 [node name="GameUI" parent="." unique_id=761857613 instance=ExtResource("2_dq1ac")]
+z_index = 40
 
 [node name="Player" parent="." unique_id=1253707706 instance=ExtResource("1_58fpa")]
 position = Vector2(720, 990)
@@ -21,7 +22,6 @@ position = Vector2(720, 990)
 test_scene = ExtResource("5_i3xij")
 
 [node name="WaveManager" parent="." unique_id=473742854 instance=ExtResource("6_dq1ac")]
-enabled = false
 
 [node name="Spawner" parent="." unique_id=2015918423 instance=ExtResource("7_i3xij")]
 scene = ExtResource("5_i3xij")

@@ -25,7 +25,7 @@ func _on_hit_box_hit(damage: int) -> void:
 
 
 func create_random_change_scene(scene: PackedScene, chance: float) -> void:
-	if scene and randf() < chance:
+	if scene and randf() * 100.0 < chance:
 		SignalHub.emit_spawn_scene(global_position, scene)
 
 

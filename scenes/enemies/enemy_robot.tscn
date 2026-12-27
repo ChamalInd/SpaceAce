@@ -10,7 +10,10 @@
 radius = 55.0
 
 [node name="EnemyRobot" unique_id=1838408001 instance=ExtResource("1_yyopm")]
+speed = 150.0
+powerup_chance = 20.0
 missile_scene = ExtResource("2_t2dte")
+missile_chance = 20.0
 points = 50
 
 [node name="Sprite2D" parent="." index="0" unique_id=1256591901]

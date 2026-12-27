@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://da8cjaogqe01v" path="res://components/hitbox/hit_box.tscn" id="2_8doye"]
 
 [node name="BaseProjectiles" type="Node2D" unique_id=1064329247]
+z_index = 1
 script = ExtResource("1_l21e5")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1538788593]

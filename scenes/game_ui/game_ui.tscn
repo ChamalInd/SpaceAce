@@ -4,9 +4,13 @@
 [ext_resource type="PackedScene" uid="uid://c0tyu33p6nvcx" path="res://components/health_bar/health_bar.tscn" id="1_sq0em"]
 [ext_resource type="AudioStream" uid="uid://8lukbk3modqu" path="res://assets/sounds/830558__universfield__dark-80s-sci-fi-atmosphere.mp3" id="2_1i64n"]
 [ext_resource type="AudioStream" uid="uid://ch6owf4tamodf" path="res://assets/sounds/Powerup2.mp3" id="4_2cwxn"]
+[ext_resource type="AudioStream" uid="uid://c3hdt24c41jlp" path="res://assets/sounds/487124__sjleilani__game-over.mp3" id="4_hk0ve"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_sq0em"]
 font_size = 42
+
+[sub_resource type="LabelSettings" id="LabelSettings_i3xij"]
+font_size = 96
 
 [node name="GameUI" type="Control" unique_id=761857613]
 process_mode = 3
@@ -48,8 +52,41 @@ stream = ExtResource("2_1i64n")
 autoplay = true
 parameters/looping = false
 
+[node name="GameOver" type="AudioStreamPlayer2D" parent="." unique_id=1476507824]
+stream = ExtResource("4_hk0ve")
+autoplay = true
+
 [node name="BoostSound" type="AudioStreamPlayer2D" parent="." unique_id=1387353932]
 stream = ExtResource("4_2cwxn")
 parameters/looping = false
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1273942971]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.1764706, 0.27058825, 0.50980395, 0.4745098)
+
+[node name="ScoreLabel2" type="Label" parent="ColorRect" unique_id=927404665]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -97.0
+offset_top = -27.0
+offset_right = 97.0
+offset_bottom = 27.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 8
+text = "GAME OVER"
+label_settings = SubResource("LabelSettings_i3xij")
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="died" from="MarginContainer/HealthBar" to="." method="_on_health_bar_died"]
