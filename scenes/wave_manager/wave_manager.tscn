@@ -23,37 +23,49 @@ metadata/_custom_type_script = "uid://nxjxu7klp5v7"
 
 [sub_resource type="Curve2D" id="Curve2D_6wv5h"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 130, -238, 0, 0, 0, 0, 139, 363, 0, 0, 0, 0, 1145, 455, 0, 0, 0, 0, 1361, 1298)
+"points": PackedVector2Array(0, 0, 0, 0, 1230, -240, 0, 0, 0, 0, 1230, 340, 0, 0, 0, 0, 170, 340, 0, 0, 0, 0, 170, -240)
 }
 point_count = 4
 
-[sub_resource type="Curve2D" id="Curve2D_6323e"]
+[sub_resource type="Curve2D" id="Curve2D_xyd4b"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 1250, -201, 0, 0, 0, 0, 1082, 309, 0, 0, 0, 0, 240, 534, 0, 0, 0, 0, 116, 1246)
-}
-point_count = 4
-
-[sub_resource type="Curve2D" id="Curve2D_2c71q"]
-_data = {
-"points": PackedVector2Array(0, 0, 0, 0, -238, -148, 0, 0, 0, 0, 524, 265, 0, 0, 0, 0, 1641, 248)
-}
-point_count = 3
-
-[sub_resource type="Curve2D" id="Curve2D_0wveh"]
-_data = {
-"points": PackedVector2Array(0, 0, 0, 0, -309, 622, 0, 0, 0, 0, 1676, 622)
+"points": PackedVector2Array(0, 0, 0, 0, -200, 420, 0, 0, 0, 0, 1600, 420)
 }
 point_count = 2
 
-[sub_resource type="Curve2D" id="Curve2D_rr1mc"]
+[sub_resource type="Curve2D" id="Curve2D_n1ybj"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 1697, -196, 0, 0, 0, 0, 958, 295, 0, 0, 0, 0, -357, 325)
+"points": PackedVector2Array(0, 0, 0, 0, -330, 30, 0, 0, 0, 0, 285, 180, 0, 0, 0, 0, 1105, 180, 0, 0, 0, 0, 1700, 30)
 }
-point_count = 3
+point_count = 4
+
+[sub_resource type="Curve2D" id="Curve2D_dx0e7"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -210, 1140, 0, 0, 0, 0, 300, 600, 0, 0, 0, 0, 1065, 600, 0, 0, 0, 0, 1682, 1140)
+}
+point_count = 4
+
+[sub_resource type="Curve2D" id="Curve2D_i8kqg"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -218, 281, 0, 0, 0, 0, 1613, 931)
+}
+point_count = 2
+
+[sub_resource type="Curve2D" id="Curve2D_i5a6h"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1653, 258, 0, 0, 0, 0, -167, 944)
+}
+point_count = 2
+
+[sub_resource type="Curve2D" id="Curve2D_m2feo"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1230, 1240, 0, 0, 0, 0, 1230, 500, 0, 0, 0, 0, 170, 500, 0, 0, 0, 0, 170, 1240)
+}
+point_count = 4
 
 [node name="WaveManager" type="Node" unique_id=473742854 node_paths=PackedStringArray("path_list")]
 script = ExtResource("1_8ipb8")
-path_list = [NodePath("Paths/Path2D"), NodePath("Paths/Path2D2"), NodePath("Paths/Path2D3"), NodePath("Paths/Path2D4"), NodePath("Paths/Path2D5")]
+path_list = [NodePath("Paths/Path2D"), NodePath("Paths/Path2D2"), NodePath("Paths/Path2D3"), NodePath("Paths/Path2D4"), NodePath("Paths/Path2D5"), NodePath("Paths/Path2D6"), NodePath("Paths/Path2D7")]
 waves_list = Array[ExtResource("2_6wv5h")]([SubResource("Resource_8ipb8"), SubResource("Resource_3otah")])
 
 [node name="WaveTimer" type="Timer" parent="." unique_id=323805180]
@@ -64,20 +76,26 @@ one_shot = true
 
 [node name="Paths" type="Node" parent="." unique_id=1314712934]
 
-[node name="Path2D" type="Path2D" parent="Paths" unique_id=1302828392]
+[node name="Path2D" type="Path2D" parent="Paths" unique_id=1776304579]
 curve = SubResource("Curve2D_6wv5h")
 
-[node name="Path2D2" type="Path2D" parent="Paths" unique_id=1488790084]
-curve = SubResource("Curve2D_6323e")
+[node name="Path2D3" type="Path2D" parent="Paths" unique_id=1123210757]
+curve = SubResource("Curve2D_xyd4b")
 
-[node name="Path2D3" type="Path2D" parent="Paths" unique_id=1949229924]
-curve = SubResource("Curve2D_2c71q")
+[node name="Path2D4" type="Path2D" parent="Paths" unique_id=2086079643]
+curve = SubResource("Curve2D_n1ybj")
 
-[node name="Path2D4" type="Path2D" parent="Paths" unique_id=1955462424]
-curve = SubResource("Curve2D_0wveh")
+[node name="Path2D5" type="Path2D" parent="Paths" unique_id=1764269337]
+curve = SubResource("Curve2D_dx0e7")
 
-[node name="Path2D5" type="Path2D" parent="Paths" unique_id=1088713610]
-curve = SubResource("Curve2D_rr1mc")
+[node name="Path2D6" type="Path2D" parent="Paths" unique_id=474687556]
+curve = SubResource("Curve2D_i8kqg")
+
+[node name="Path2D7" type="Path2D" parent="Paths" unique_id=477414571]
+curve = SubResource("Curve2D_i5a6h")
+
+[node name="Path2D2" type="Path2D" parent="Paths" unique_id=281040941]
+curve = SubResource("Curve2D_m2feo")
 
 [connection signal="timeout" from="WaveTimer" to="." method="_on_wave_timer_timeout"]
 [connection signal="timeout" from="ShipTimer" to="." method="_on_ship_timer_timeout"]

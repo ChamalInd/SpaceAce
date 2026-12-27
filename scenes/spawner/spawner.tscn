@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b21gmjx41yhnb"]
+
+[ext_resource type="Script" uid="uid://b8berikvuq60c" path="res://scenes/spawner/spawner.gd" id="1_eoeca"]
+
+[node name="Spawner" type="Node" unique_id=2015918423]
+script = ExtResource("1_eoeca")
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1557150765]
+
+[connection signal="timeout" from="SpawnTimer" to="." method="_on_spawn_timer_timeout"]

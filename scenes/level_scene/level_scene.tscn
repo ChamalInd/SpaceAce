@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://ces6q37wwbm12" path="res://scenes/object_container/object_container.tscn" id="3_dyfst"]
 [ext_resource type="PackedScene" uid="uid://c2fm46tnmx2pn" path="res://scenes/projectiles/asteroid.tscn" id="5_i3xij"]
 [ext_resource type="PackedScene" uid="uid://dhmbb8btui3hp" path="res://scenes/wave_manager/wave_manager.tscn" id="6_dq1ac"]
+[ext_resource type="PackedScene" uid="uid://b21gmjx41yhnb" path="res://scenes/spawner/spawner.tscn" id="7_i3xij"]
 
 [node name="LevelScene" type="Node" unique_id=1150981941]
 
@@ -20,3 +21,7 @@ position = Vector2(720, 990)
 test_scene = ExtResource("5_i3xij")
 
 [node name="WaveManager" parent="." unique_id=473742854 instance=ExtResource("6_dq1ac")]
+enabled = false
+
+[node name="Spawner" parent="." unique_id=2015918423 instance=ExtResource("7_i3xij")]
+scene = ExtResource("5_i3xij")
