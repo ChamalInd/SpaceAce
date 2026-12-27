@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cyqs6mhmiflcu" path="res://scenes/background/background.tscn" id="2_mhoea"]
 [ext_resource type="PackedScene" uid="uid://ces6q37wwbm12" path="res://scenes/object_container/object_container.tscn" id="3_dyfst"]
 [ext_resource type="PackedScene" uid="uid://bhg8ti2lskd8w" path="res://scenes/enemies/enemy_vee.tscn" id="4_10ca3"]
+[ext_resource type="PackedScene" uid="uid://c2fm46tnmx2pn" path="res://scenes/projectiles/asteroid.tscn" id="5_i3xij"]
 [ext_resource type="PackedScene" uid="uid://dv6y0vxpg8n73" path="res://scenes/enemies/enemy_robot.tscn" id="5_odx7e"]
 
 [sub_resource type="Curve2D" id="Curve2D_dyfst"]
@@ -23,6 +24,7 @@ point_count = 2
 position = Vector2(720, 990)
 
 [node name="ObjectContainer" parent="." unique_id=1067009169 instance=ExtResource("3_dyfst")]
+test_scene = ExtResource("5_i3xij")
 
 [node name="EnemyPath" type="Path2D" parent="." unique_id=823023145]
 curve = SubResource("Curve2D_dyfst")

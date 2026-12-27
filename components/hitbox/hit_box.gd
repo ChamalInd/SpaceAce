@@ -32,9 +32,12 @@ func _ready() -> void:
 
 
 func reset() -> void:
-	invinsibility_timer.start(invincible_time)
 	_collisions_left = max_collisions
-	_invincible = true
+	
+	_invincible = false
+	if not is_zero_approx(invincible_time):
+		invinsibility_timer.start(invincible_time)
+		_invincible = true
 
 
 func _on_area_entered(area: Area2D) -> void:

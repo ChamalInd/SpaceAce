@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://bgylvm0yyy0kn"]
+
+[ext_resource type="Script" uid="uid://b8o8wcv2yo87n" path="res://scenes/asteroid_explotion/asteroid_explotion.gd" id="1_7mfe8"]
+[ext_resource type="PackedScene" uid="uid://dmkbitvw5lpmx" path="res://scenes/asteroid_explotion/asteroid_piece.tscn" id="3_j6maq"]
+[ext_resource type="AudioStream" uid="uid://dhavfqmyg4gtl" path="res://assets/sounds/AsteroidExplosion.wav" id="4_vd2gu"]
+
+[node name="AsteroidExplotion" type="Node2D" unique_id=571110871]
+script = ExtResource("1_7mfe8")
+
+[node name="Pieces" type="Node2D" parent="." unique_id=1337154497]
+
+[node name="AsteroidPiece" parent="Pieces" unique_id=557611508 instance=ExtResource("3_j6maq")]
+position = Vector2(-69, -26)
+
+[node name="AsteroidPiece2" parent="Pieces" unique_id=2056254629 instance=ExtResource("3_j6maq")]
+position = Vector2(-40, -45)
+
+[node name="AsteroidPiece3" parent="Pieces" unique_id=1283623812 instance=ExtResource("3_j6maq")]
+position = Vector2(-10, -58)
+
+[node name="AsteroidPiece4" parent="Pieces" unique_id=1463304723 instance=ExtResource("3_j6maq")]
+position = Vector2(26, -66)
+
+[node name="AsteroidPiece5" parent="Pieces" unique_id=70334300 instance=ExtResource("3_j6maq")]
+position = Vector2(45, -46)
+
+[node name="AsteroidPiece6" parent="Pieces" unique_id=1653744983 instance=ExtResource("3_j6maq")]
+position = Vector2(63, -21)
+
+[node name="AsteroidPiece7" parent="Pieces" unique_id=723792272 instance=ExtResource("3_j6maq")]
+position = Vector2(74, 11)
+
+[node name="AsteroidPiece8" parent="Pieces" unique_id=16602926 instance=ExtResource("3_j6maq")]
+position = Vector2(59, 40)
+
+[node name="AsteroidPiece9" parent="Pieces" unique_id=1328436958 instance=ExtResource("3_j6maq")]
+position = Vector2(31, 61)
+
+[node name="AsteroidPiece10" parent="Pieces" unique_id=1105391381 instance=ExtResource("3_j6maq")]
+position = Vector2(-11, 62)
+
+[node name="AsteroidPiece11" parent="Pieces" unique_id=206772587 instance=ExtResource("3_j6maq")]
+position = Vector2(-45, 47)
+
+[node name="AsteroidPiece12" parent="Pieces" unique_id=441569945 instance=ExtResource("3_j6maq")]
+position = Vector2(-62, 13)
+
+[node name="AsteroidPiece13" parent="Pieces" unique_id=480076312 instance=ExtResource("3_j6maq")]
+position = Vector2(-27, -7)
+
+[node name="AsteroidPiece14" parent="Pieces" unique_id=603032838 instance=ExtResource("3_j6maq")]
+position = Vector2(-9, 22)
+
+[node name="AsteroidPiece15" parent="Pieces" unique_id=1906872509 instance=ExtResource("3_j6maq")]
+position = Vector2(27, 8)
+
+[node name="AsteroidPiece16" parent="Pieces" unique_id=1321387374 instance=ExtResource("3_j6maq")]
+position = Vector2(10, -20)
+
+[node name="Sound" type="AudioStreamPlayer2D" parent="." unique_id=284613197]
+stream = ExtResource("4_vd2gu")
+
+[node name="Timer" type="Timer" parent="." unique_id=972125039]
+wait_time = 3.0
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
