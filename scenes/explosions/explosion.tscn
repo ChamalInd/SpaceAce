@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dlrwrfj3ek5lh"]
+
+[ext_resource type="Script" uid="uid://bnokajwx4kgnv" path="res://scenes/explosions/explosion.gd" id="1_o7lom"]
+
+[node name="Explosion" type="Node2D" unique_id=80019150]
+script = ExtResource("1_o7lom")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1689104090]
+emitting = false
+one_shot = true
+
+[node name="SoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=2069258157]
+
+[connection signal="finished" from="SoundEffect" to="." method="deactivate"]

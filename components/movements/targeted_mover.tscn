@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://doiv5o61uy8h2"]
+
+[ext_resource type="Script" uid="uid://dbw016qp762ev" path="res://components/movements/targeted_mover.gd" id="1_dyqrc"]
+
+[node name="TargetedMover" type="Node" unique_id=769387932]
+script = ExtResource("1_dyqrc")

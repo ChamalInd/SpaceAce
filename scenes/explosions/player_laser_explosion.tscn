@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://enjs1aow0xyb"]
+
+[ext_resource type="PackedScene" uid="uid://dlrwrfj3ek5lh" path="res://scenes/explosions/explosion.tscn" id="1_tw8oq"]
+[ext_resource type="Texture2D" uid="uid://bkdyygvheb3kc" path="res://assets/textures/ParticleDot16.png" id="2_5ujpr"]
+[ext_resource type="AudioStream" uid="uid://bqnjnxhln6esb" path="res://assets/sounds/583451__hit.wav" id="2_an15l"]
+
+[sub_resource type="Curve" id="Curve_xk5cx"]
+_data = [Vector2(0.012019232, 0.0026454926), 0.0, 0.0, 0, 0, Vector2(0.30769232, 1), 0.0, 0.0, 0, 0, Vector2(0.99038464, 0.018518448), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_allfu"]
+offsets = PackedFloat32Array(0.320442, 0.51657456, 0.8839779, 1)
+colors = PackedColorArray(0.3372549, 0.81960785, 0.8352941, 1, 0.06666667, 0.34117648, 0.7490196, 1, 1.2832527, 2.9135547, 2.9697719, 1, 1.2832527, 2.9135547, 2.9697719, 0)
+
+[node name="PlayerLaserExplosion" unique_id=80019150 instance=ExtResource("1_tw8oq")]
+
+[node name="CPUParticles2D" parent="." index="0" unique_id=1689104090]
+amount = 64
+texture = ExtResource("2_5ujpr")
+lifetime = 0.6
+explosiveness = 0.52
+randomness = 0.25
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 40.0
+initial_velocity_max = 60.0
+radial_accel_min = 400.0
+radial_accel_max = 600.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+scale_amount_curve = SubResource("Curve_xk5cx")
+color_ramp = SubResource("Gradient_allfu")
+
+[node name="SoundEffect" parent="." index="1" unique_id=2069258157]
+stream = ExtResource("2_an15l")

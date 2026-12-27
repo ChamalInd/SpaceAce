@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bcb3mi1xg1ltf"]
+
+[ext_resource type="Script" uid="uid://1ebvans2dodf" path="res://components/movements/mover.gd" id="1_fldi7"]
+
+[node name="Mover" type="Node" unique_id=435197796]
+script = ExtResource("1_fldi7")

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://g42la08t77x8"]
+
+[ext_resource type="PackedScene" uid="uid://dlrwrfj3ek5lh" path="res://scenes/explosions/explosion.tscn" id="1_fed7e"]
+[ext_resource type="Texture2D" uid="uid://kgx6b0dbviac" path="res://assets/textures/MagicSmall.png" id="2_npt7f"]
+[ext_resource type="AudioStream" uid="uid://c4j56bmin8slp" path="res://assets/sounds/252198__pepingrillin__rocket_impact_short.wav" id="3_xk5cx"]
+
+[sub_resource type="Curve" id="Curve_hgv2g"]
+_data = [Vector2(0.012019232, 0), 0.0, 0.0, 0, 0, Vector2(0.2019231, 0.994709), 0.0, 0.0, 0, 0, Vector2(0.5480769, 0.98677254), 0.0, 0.0, 0, 0, Vector2(0.70913464, 0.6084656), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 5
+
+[sub_resource type="Gradient" id="Gradient_loly4"]
+offsets = PackedFloat32Array(0.58563536, 1)
+colors = PackedColorArray(4.3403955, 1.3668355, 0.9257029, 1, 1, 1, 1, 1)
+
+[node name="EnemyLaserExplosion" unique_id=80019150 instance=ExtResource("1_fed7e")]
+
+[node name="CPUParticles2D" parent="." index="0" unique_id=1689104090]
+amount = 32
+texture = ExtResource("2_npt7f")
+lifetime = 0.8
+explosiveness = 0.75
+randomness = 0.29
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 10.0
+initial_velocity_max = 20.0
+angular_velocity_min = -360.0
+angular_velocity_max = 360.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+scale_amount_curve = SubResource("Curve_hgv2g")
+color_ramp = SubResource("Gradient_loly4")
+
+[node name="SoundEffect" parent="." index="1" unique_id=2069258157]
+stream = ExtResource("3_xk5cx")

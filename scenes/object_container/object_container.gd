@@ -2,7 +2,6 @@ extends Node
 
 @export var test_scene: PackedScene
 
-
 var _pool: Dictionary[PackedScene, ScenePool] = {}
 
 
@@ -10,13 +9,13 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("test"):
 		on_spawn_pool_object(
 			Vector2(
-				randf_range(400, 1000),
-				randf_range(300, 700)
+				randf_range(300, 400),
+				randf_range(300, 400)
 			),
 			test_scene
 		)
-		
-		
+
+
 func on_spawn_pool_object(position: Vector2, scene: PackedScene) -> void:
 	#call_deferred("spawn_deferred", position, scene)
 	spawn_deferred.call_deferred(position, scene)

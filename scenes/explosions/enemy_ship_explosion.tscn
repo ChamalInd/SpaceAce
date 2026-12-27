@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cdlou8vl1tj66"]
+
+[ext_resource type="PackedScene" uid="uid://dlrwrfj3ek5lh" path="res://scenes/explosions/explosion.tscn" id="1_4esmp"]
+[ext_resource type="Texture2D" uid="uid://d1ioqdx2yl7o4" path="res://assets/textures/scorch_02.png" id="2_v5w2u"]
+[ext_resource type="AudioStream" uid="uid://lfaotbbwdxeh" path="res://assets/sounds/93834__cgeffex__huge-explosion.wav" id="3_6ddlo"]
+[ext_resource type="AudioStream" uid="uid://dhavfqmyg4gtl" path="res://assets/sounds/AsteroidExplosion.wav" id="4_v5w2u"]
+
+[sub_resource type="Curve" id="Curve_po5sc"]
+_data = [Vector2(0, 0.007936478), 0.0, 0.0, 0, 0, Vector2(0.14663464, 0.5079365), 0.0, 0.0, 0, 0, Vector2(0.2740385, 0.5582011), 0.0, 0.0, 0, 0, Vector2(0.36298078, 0.95502645), 0.0, 0.0, 0, 0, Vector2(0.6730769, 0.994709), 0.0, 0.0, 0, 0, Vector2(0.9975962, 0.023809433), 0.0, 0.0, 0, 0]
+point_count = 6
+
+[sub_resource type="Gradient" id="Gradient_po5sc"]
+offsets = PackedFloat32Array(0, 0.35359117, 0.7983425, 1)
+colors = PackedColorArray(1, 1, 1, 1, 2.4973502, 1.5011723, 0.6473055, 1, 2.4973502, 1.5011723, 0.6473055, 1, 0.94509804, 0.5686275, 0.20784314, 0.12941177)
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_5ujpr"]
+streams_count = 2
+stream_0/stream = ExtResource("3_6ddlo")
+stream_1/stream = ExtResource("4_v5w2u")
+
+[node name="EnemyShipExplosion" unique_id=80019150 instance=ExtResource("1_4esmp")]
+
+[node name="CPUParticles2D" parent="." index="0" unique_id=1689104090]
+amount = 48
+texture = ExtResource("2_v5w2u")
+lifetime = 1.2
+explosiveness = 0.64
+randomness = 0.23
+emission_shape = 2
+emission_sphere_radius = 26.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 30.0
+initial_velocity_max = 40.0
+radial_accel_min = 20.0
+radial_accel_max = 30.0
+angle_max = 360.0
+scale_amount_min = 0.3
+scale_amount_max = 0.7
+scale_amount_curve = SubResource("Curve_po5sc")
+color_ramp = SubResource("Gradient_po5sc")
+
+[node name="SoundEffect" parent="." index="1" unique_id=2069258157]
+stream = SubResource("AudioStreamRandomizer_5ujpr")

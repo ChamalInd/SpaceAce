@@ -9,6 +9,6 @@
 [node name="Background" parent="." unique_id=1816166616 instance=ExtResource("2_mhoea")]
 
 [node name="Player" parent="." unique_id=1253707706 instance=ExtResource("1_58fpa")]
-position = Vector2(391, 268)
+position = Vector2(271, 635)
 
 [node name="ObjectContainer" parent="." unique_id=1067009169 instance=ExtResource("3_dyfst")]

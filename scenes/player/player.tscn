@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://c7i0eboql17p3" path="res://scenes/player_thrust/player_thrust.tscn" id="1_gmlin"]
 [ext_resource type="PackedScene" uid="uid://jsleh5tne6e6" path="res://components/movements/player_movement.tscn" id="2_dovo2"]
 
-[node name="Player" type="Node2D" unique_id=1253707706]
+[node name="Player" type="Node2D" unique_id=1253707706 groups=["player"]]
 
 [node name="PlayerThrust" parent="." unique_id=2066873491 instance=ExtResource("1_gmlin")]
 position = Vector2(-44, 14)

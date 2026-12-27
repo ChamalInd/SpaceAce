@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c2kiogcu2bs7h"]
+
+[ext_resource type="Script" uid="uid://xiksa16036c8" path="res://components/movements/homing_mover.gd" id="1_8u80l"]
+
+[node name="HomingMover" type="Node" unique_id=581589041]
+script = ExtResource("1_8u80l")
