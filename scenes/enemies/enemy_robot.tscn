@@ -32,3 +32,4 @@ offset_right = 50.0
 offset_bottom = -74.0
 level_mid = 50
 start_health = 70
+max_health = 70
