@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://c4l87jfqs05wy" path="res://scenes/player/player.tscn" id="1_58fpa"]
 [ext_resource type="PackedScene" uid="uid://cyqs6mhmiflcu" path="res://scenes/background/background.tscn" id="2_mhoea"]
 [ext_resource type="PackedScene" uid="uid://ces6q37wwbm12" path="res://scenes/object_container/object_container.tscn" id="3_dyfst"]
+[ext_resource type="PackedScene" uid="uid://bhg8ti2lskd8w" path="res://scenes/enemies/enemy_vee.tscn" id="4_10ca3"]
+[ext_resource type="PackedScene" uid="uid://dv6y0vxpg8n73" path="res://scenes/enemies/enemy_robot.tscn" id="5_odx7e"]
 
 [sub_resource type="Curve2D" id="Curve2D_dyfst"]
 _data = {
@@ -21,3 +23,10 @@ position = Vector2(271, 635)
 
 [node name="EnemyPath" type="Path2D" parent="." unique_id=823023145]
 curve = SubResource("Curve2D_dyfst")
+
+[node name="EnemyVee" parent="EnemyPath" unique_id=1838408001 instance=ExtResource("4_10ca3")]
+position = Vector2(264.9919, 324.81915)
+progress = 100.0
+
+[node name="EnemyRobot" parent="EnemyPath" unique_id=685699030 instance=ExtResource("5_odx7e")]
+position = Vector2(165, 325)

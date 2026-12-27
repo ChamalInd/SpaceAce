@@ -2,9 +2,16 @@
 
 [ext_resource type="PackedScene" uid="uid://c8q1vls072048" path="res://scenes/enemies/enemy_base.tscn" id="1_yyopm"]
 [ext_resource type="Texture2D" uid="uid://u6jmjoem641h" path="res://assets/images/Enemy3.png" id="2_8o8g3"]
+[ext_resource type="PackedScene" uid="uid://crnysp5180pgb" path="res://scenes/projectiles/enemy_bomb.tscn" id="3_iqxfk"]
+[ext_resource type="AudioStream" uid="uid://bwrh48v2l3152" path="res://assets/sounds/685916_whoosh.wav" id="4_t2dte"]
 
 [node name="EnemyRobot" unique_id=1838408001 instance=ExtResource("1_yyopm")]
 
 [node name="Sprite2D" parent="." index="0" unique_id=1256591901]
-scale = Vector2(0.9, 0.9)
+scale = Vector2(1.2, 1.2)
 texture = ExtResource("2_8o8g3")
+
+[node name="Shooter" parent="." index="1" unique_id=1641238510]
+position = Vector2(0, 37)
+projectile_scene = ExtResource("3_iqxfk")
+launch_sound = ExtResource("4_t2dte")

@@ -2,10 +2,18 @@
 
 [ext_resource type="PackedScene" uid="uid://c8q1vls072048" path="res://scenes/enemies/enemy_base.tscn" id="1_8ertw"]
 [ext_resource type="Texture2D" uid="uid://c6d6rqaw3o4wk" path="res://assets/images/Enemy1.png" id="2_ubim6"]
+[ext_resource type="PackedScene" uid="uid://dcg86u7xk2vc1" path="res://scenes/projectiles/enemy_laser.tscn" id="3_dt8h8"]
+[ext_resource type="AudioStream" uid="uid://ebfedm722tq0" path="res://assets/sounds/Blaster1_short.wav" id="4_106jv"]
 
 [node name="EnemyVee" unique_id=1838408001 instance=ExtResource("1_8ertw")]
 
 [node name="Sprite2D" parent="." index="0" unique_id=1256591901]
 rotation = 3.1415927
-scale = Vector2(0.8, 0.8)
+scale = Vector2(1.1, 1.1)
 texture = ExtResource("2_ubim6")
+
+[node name="Shooter" parent="." index="1" unique_id=1641238510]
+position = Vector2(0, 67)
+shoot_wait = 2.0
+projectile_scene = ExtResource("3_dt8h8")
+launch_sound = ExtResource("4_106jv")

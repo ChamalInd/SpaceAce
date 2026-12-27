@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dgx7t3xswyom5"]
+
+[ext_resource type="Script" uid="uid://b4abfk7c8edu4" path="res://scenes/shooter/shooter.gd" id="1_gmxs7"]
+
+[node name="Shooter" type="Node2D" unique_id=1641238510]
+script = ExtResource("1_gmxs7")
+
+[node name="Timer" type="Timer" parent="." unique_id=507354864]
+one_shot = true
+
+[node name="Sound" type="AudioStreamPlayer2D" parent="." unique_id=760491420]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -7,11 +7,11 @@
 [node name="EnemyBomb" unique_id=1064329247 instance=ExtResource("1_4dppq")]
 
 [node name="Sprite2D" parent="." index="0" unique_id=1538788593]
-scale = Vector2(0.9, 0.9)
+scale = Vector2(0.6, 0.6)
 texture = ExtResource("2_rglfq")
 
 [node name="ScreenNotifier" parent="." index="1" unique_id=1752647220]
-rect = Rect2(-35, -55, 69, 112)
+rect = Rect2(-23, -36, 46, 75)
 
 [node name="TargetedMover" parent="." index="3" unique_id=769387932 instance=ExtResource("3_02nvc")]
 speed = 100.0

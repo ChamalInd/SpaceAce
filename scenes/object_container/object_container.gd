@@ -5,6 +5,10 @@ extends Node
 var _pool: Dictionary[PackedScene, ScenePool] = {}
 
 
+func _ready() -> void:
+	SignalHub.spawn_scene.connect(on_spawn_pool_object)
+
+
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("test"):
 		on_spawn_pool_object(
