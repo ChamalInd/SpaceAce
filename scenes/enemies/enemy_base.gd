@@ -10,6 +10,7 @@ extends PathFollow2D
 @export var powerup_chance: float = 25.0
 @export var missile_scene: PackedScene
 @export var missile_chance: float = 100.0
+@export var points: int = 0
 
 
 func _physics_process(delta: float) -> void:
@@ -33,6 +34,8 @@ func _on_health_bar_died() -> void:
 	
 	create_random_change_scene(powerup_scene, powerup_chance)
 	create_random_change_scene(missile_scene, missile_chance)
+	
+	SignalHub.emit_point_scored(points)
 	
 	var tween: Tween = create_tween()
 	tween.tween_property(sprite_2d, "modulate", Color.RED, 0.25)

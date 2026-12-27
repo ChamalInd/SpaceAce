@@ -11,6 +11,7 @@ radius = 55.0
 
 [node name="EnemyRobot" unique_id=1838408001 instance=ExtResource("1_yyopm")]
 missile_scene = ExtResource("2_t2dte")
+points = 50
 
 [node name="Sprite2D" parent="." index="0" unique_id=1256591901]
 scale = Vector2(1.3, 1.3)
@@ -29,3 +30,5 @@ offset_left = -50.0
 offset_top = -80.0
 offset_right = 50.0
 offset_bottom = -74.0
+level_mid = 50
+start_health = 70

@@ -10,6 +10,7 @@ radius = 28.0
 
 [node name="EnemyBomb" unique_id=1064329247 instance=ExtResource("1_4dppq")]
 explosion_scene = ExtResource("2_tas3n")
+points = 10
 
 [node name="Sprite2D" parent="." index="0" unique_id=1538788593]
 scale = Vector2(0.6, 0.6)

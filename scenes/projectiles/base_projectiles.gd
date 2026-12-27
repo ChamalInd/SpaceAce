@@ -6,6 +6,7 @@ extends Poolable
 
 @export var explosion_scene: PackedScene
 @export var explosion_margin: float = 40.0
+@export var points: int = 0
 
 var _mover: Mover
 
@@ -43,5 +44,6 @@ func _on_life_timer_timeout() -> void:
 
 
 func _on_hit_box_died(collided_with: Area2D) -> void:
+	SignalHub.emit_point_scored(points)
 	explode(collided_with.global_position)
 	deactivate()

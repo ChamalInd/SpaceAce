@@ -11,6 +11,7 @@ height = 70.0
 
 [node name="HomingMissle" unique_id=1064329247 instance=ExtResource("1_3ty55")]
 explosion_scene = ExtResource("2_efk5c")
+points = 20
 
 [node name="Sprite2D" parent="." index="0" unique_id=1538788593]
 rotation = 1.5707964
