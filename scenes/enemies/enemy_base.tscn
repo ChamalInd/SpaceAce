@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c8q1vls072048"]
+
+[ext_resource type="Script" uid="uid://dsnj34u8byfbt" path="res://scenes/enemies/enemy_base.gd" id="1_qty17"]
+
+[node name="EnemyBase" type="PathFollow2D" unique_id=1838408001]
+rotates = false
+loop = false
+script = ExtResource("1_qty17")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1256591901]

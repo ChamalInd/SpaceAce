@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bhg8ti2lskd8w"]
+
+[ext_resource type="PackedScene" uid="uid://c8q1vls072048" path="res://scenes/enemies/enemy_base.tscn" id="1_8ertw"]
+[ext_resource type="Texture2D" uid="uid://c6d6rqaw3o4wk" path="res://assets/images/Enemy1.png" id="2_ubim6"]
+
+[node name="EnemyVee" unique_id=1838408001 instance=ExtResource("1_8ertw")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1256591901]
+rotation = 3.1415927
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_ubim6")

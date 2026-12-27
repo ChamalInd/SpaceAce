@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dv6y0vxpg8n73"]
+
+[ext_resource type="PackedScene" uid="uid://c8q1vls072048" path="res://scenes/enemies/enemy_base.tscn" id="1_yyopm"]
+[ext_resource type="Texture2D" uid="uid://u6jmjoem641h" path="res://assets/images/Enemy3.png" id="2_8o8g3"]
+
+[node name="EnemyRobot" unique_id=1838408001 instance=ExtResource("1_yyopm")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1256591901]
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("2_8o8g3")

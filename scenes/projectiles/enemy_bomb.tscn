@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://crnysp5180pgb"]
+
+[ext_resource type="PackedScene" uid="uid://8fvgv4yhhmvj" path="res://scenes/projectiles/base_projectiles.tscn" id="1_4dppq"]
+[ext_resource type="Texture2D" uid="uid://ccm4gp4ggbf2k" path="res://assets/images/Bomb.png" id="2_rglfq"]
+[ext_resource type="PackedScene" uid="uid://doiv5o61uy8h2" path="res://components/movements/targeted_mover.tscn" id="3_02nvc"]
+
+[node name="EnemyBomb" unique_id=1064329247 instance=ExtResource("1_4dppq")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1538788593]
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("2_rglfq")
+
+[node name="ScreenNotifier" parent="." index="1" unique_id=1752647220]
+rect = Rect2(-35, -55, 69, 112)
+
+[node name="TargetedMover" parent="." index="3" unique_id=769387932 instance=ExtResource("3_02nvc")]
+speed = 100.0

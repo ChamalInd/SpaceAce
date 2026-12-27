@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cjx3tj7257yhu"]
+
+[ext_resource type="PackedScene" uid="uid://8fvgv4yhhmvj" path="res://scenes/projectiles/base_projectiles.tscn" id="1_tsb37"]
+[ext_resource type="Texture2D" uid="uid://sgpyc4mmt430" path="res://assets/images/LaserBlue.png" id="2_5bua0"]
+[ext_resource type="PackedScene" uid="uid://bcb3mi1xg1ltf" path="res://components/movements/mover.tscn" id="3_0tms7"]
+
+[node name="PlayerLaser" unique_id=1064329247 instance=ExtResource("1_tsb37")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1538788593]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_5bua0")
+
+[node name="ScreenNotifier" parent="." index="1" unique_id=1752647220]
+rect = Rect2(-10, -37, 20, 75)
+
+[node name="Mover" parent="." index="3" unique_id=435197796 instance=ExtResource("3_0tms7")]
+speed = 200.0
+direction = Vector2(0, -1)

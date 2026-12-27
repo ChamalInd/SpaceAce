@@ -4,6 +4,12 @@
 [ext_resource type="PackedScene" uid="uid://cyqs6mhmiflcu" path="res://scenes/background/background.tscn" id="2_mhoea"]
 [ext_resource type="PackedScene" uid="uid://ces6q37wwbm12" path="res://scenes/object_container/object_container.tscn" id="3_dyfst"]
 
+[sub_resource type="Curve2D" id="Curve2D_dyfst"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 165, 325, 0, 0, 0, 0, 1271, 323)
+}
+point_count = 2
+
 [node name="LevelScene" type="Node" unique_id=1150981941]
 
 [node name="Background" parent="." unique_id=1816166616 instance=ExtResource("2_mhoea")]
@@ -12,3 +18,6 @@
 position = Vector2(271, 635)
 
 [node name="ObjectContainer" parent="." unique_id=1067009169 instance=ExtResource("3_dyfst")]
+
+[node name="EnemyPath" type="Path2D" parent="." unique_id=823023145]
+curve = SubResource("Curve2D_dyfst")
