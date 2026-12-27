@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dqbvkqdgg2sm0"]
 
 [ext_resource type="PackedScene" uid="uid://8fvgv4yhhmvj" path="res://scenes/projectiles/base_projectiles.tscn" id="1_3ty55"]
+[ext_resource type="PackedScene" uid="uid://g42la08t77x8" path="res://scenes/explosions/enemy_laser_explosion.tscn" id="2_efk5c"]
 [ext_resource type="Texture2D" uid="uid://be7s4athj7eho" path="res://assets/images/HomingMissile.png" id="2_hx33d"]
 [ext_resource type="PackedScene" uid="uid://c2kiogcu2bs7h" path="res://components/movements/homing_mover.tscn" id="3_efk5c"]
 
@@ -9,6 +10,7 @@ radius = 22.0
 height = 70.0
 
 [node name="HomingMissle" unique_id=1064329247 instance=ExtResource("1_3ty55")]
+explosion_scene = ExtResource("2_efk5c")
 
 [node name="Sprite2D" parent="." index="0" unique_id=1538788593]
 rotation = 1.5707964

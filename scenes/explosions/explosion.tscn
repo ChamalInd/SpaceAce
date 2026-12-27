@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bnokajwx4kgnv" path="res://scenes/explosions/explosion.gd" id="1_o7lom"]
 
 [node name="Explosion" type="Node2D" unique_id=80019150]
+z_index = 20
 script = ExtResource("1_o7lom")
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1689104090]

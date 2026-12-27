@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dcg86u7xk2vc1"]
 
 [ext_resource type="PackedScene" uid="uid://8fvgv4yhhmvj" path="res://scenes/projectiles/base_projectiles.tscn" id="1_oy1wp"]
+[ext_resource type="PackedScene" uid="uid://g42la08t77x8" path="res://scenes/explosions/enemy_laser_explosion.tscn" id="2_c6351"]
 [ext_resource type="Texture2D" uid="uid://btl5dj1x15ktq" path="res://assets/images/LaserOrange.png" id="2_gwdq2"]
 [ext_resource type="PackedScene" uid="uid://bcb3mi1xg1ltf" path="res://components/movements/mover.tscn" id="3_gwdq2"]
 
@@ -9,6 +10,8 @@ radius = 5.0
 height = 65.0
 
 [node name="EnemyLaser" unique_id=1064329247 instance=ExtResource("1_oy1wp")]
+explosion_scene = ExtResource("2_c6351")
+explosion_margin = 20.0
 
 [node name="Sprite2D" parent="." index="0" unique_id=1538788593]
 scale = Vector2(0.5, 0.5)
