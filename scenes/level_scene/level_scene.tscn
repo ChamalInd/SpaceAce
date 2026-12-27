@@ -4,15 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://dkt2afsntfbnr" path="res://scenes/game_ui/game_ui.tscn" id="2_dq1ac"]
 [ext_resource type="PackedScene" uid="uid://cyqs6mhmiflcu" path="res://scenes/background/background.tscn" id="2_mhoea"]
 [ext_resource type="PackedScene" uid="uid://ces6q37wwbm12" path="res://scenes/object_container/object_container.tscn" id="3_dyfst"]
-[ext_resource type="PackedScene" uid="uid://bhg8ti2lskd8w" path="res://scenes/enemies/enemy_vee.tscn" id="4_10ca3"]
 [ext_resource type="PackedScene" uid="uid://c2fm46tnmx2pn" path="res://scenes/projectiles/asteroid.tscn" id="5_i3xij"]
-[ext_resource type="PackedScene" uid="uid://dv6y0vxpg8n73" path="res://scenes/enemies/enemy_robot.tscn" id="5_odx7e"]
-
-[sub_resource type="Curve2D" id="Curve2D_dyfst"]
-_data = {
-"points": PackedVector2Array(0, 0, 0, 0, 165, 325, 0, 0, 0, 0, 1271, 323)
-}
-point_count = 2
+[ext_resource type="PackedScene" uid="uid://dhmbb8btui3hp" path="res://scenes/wave_manager/wave_manager.tscn" id="6_dq1ac"]
 
 [node name="LevelScene" type="Node" unique_id=1150981941]
 
@@ -26,12 +19,4 @@ position = Vector2(720, 990)
 [node name="ObjectContainer" parent="." unique_id=1067009169 instance=ExtResource("3_dyfst")]
 test_scene = ExtResource("5_i3xij")
 
-[node name="EnemyPath" type="Path2D" parent="." unique_id=823023145]
-curve = SubResource("Curve2D_dyfst")
-
-[node name="EnemyVee" parent="EnemyPath" unique_id=1838408001 instance=ExtResource("4_10ca3")]
-position = Vector2(264.9919, 324.81915)
-progress = 100.0
-
-[node name="EnemyRobot" parent="EnemyPath" unique_id=685699030 instance=ExtResource("5_odx7e")]
-position = Vector2(165, 325)
+[node name="WaveManager" parent="." unique_id=473742854 instance=ExtResource("6_dq1ac")]
