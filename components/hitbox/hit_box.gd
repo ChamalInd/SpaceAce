@@ -37,5 +37,5 @@ func _on_area_entered(area: Area2D) -> void:
 	
 	_collisions_left -= 1
 	if _collisions_left <= 0:
-		print(get_parent().name, " died")
+		#print(get_parent().name, " died")
 		died.emit(area)

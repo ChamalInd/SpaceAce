@@ -1,17 +1,18 @@
 [gd_scene format=3 uid="uid://c4l87jfqs05wy"]
 
+[ext_resource type="Script" uid="uid://ejg0e5ph7nba" path="res://scenes/player/player.gd" id="1_0owmy"]
 [ext_resource type="Texture2D" uid="uid://y6tk7g15n0kw" path="res://assets/images/player.png" id="1_8afob"]
 [ext_resource type="PackedScene" uid="uid://c7i0eboql17p3" path="res://scenes/player_thrust/player_thrust.tscn" id="1_gmlin"]
 [ext_resource type="PackedScene" uid="uid://jsleh5tne6e6" path="res://components/movements/player_movement.tscn" id="2_dovo2"]
 [ext_resource type="PackedScene" uid="uid://drijkfy5gl2mb" path="res://components/shooter/manual_shooter.tscn" id="4_p47bc"]
 [ext_resource type="PackedScene" uid="uid://cjx3tj7257yhu" path="res://scenes/projectiles/player_laser.tscn" id="5_75vfm"]
 [ext_resource type="PackedScene" uid="uid://da8cjaogqe01v" path="res://components/hitbox/hit_box.tscn" id="6_75vfm"]
-[ext_resource type="PackedScene" uid="uid://c0tyu33p6nvcx" path="res://components/health_bar/health_bar.tscn" id="7_0owmy"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ycddr"]
 radius = 45.0
 
 [node name="Player" type="Node2D" unique_id=1253707706 groups=["player"]]
+script = ExtResource("1_0owmy")
 
 [node name="PlayerThrust" parent="." unique_id=2066873491 instance=ExtResource("1_gmlin")]
 position = Vector2(-44, 14)
@@ -34,5 +35,4 @@ collision_mask = 10
 collision_shape = SubResource("CircleShape2D_ycddr")
 damage_dealt = 0
 
-[node name="HealthBar" parent="." unique_id=1162855233 instance=ExtResource("7_0owmy")]
-visible = false
+[connection signal="hit" from="HitBox" to="." method="_on_hit_box_hit"]

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cwbtsiqk5h56r"]
 
 [ext_resource type="PackedScene" uid="uid://c4l87jfqs05wy" path="res://scenes/player/player.tscn" id="1_58fpa"]
+[ext_resource type="PackedScene" uid="uid://dkt2afsntfbnr" path="res://scenes/game_ui/game_ui.tscn" id="2_dq1ac"]
 [ext_resource type="PackedScene" uid="uid://cyqs6mhmiflcu" path="res://scenes/background/background.tscn" id="2_mhoea"]
 [ext_resource type="PackedScene" uid="uid://ces6q37wwbm12" path="res://scenes/object_container/object_container.tscn" id="3_dyfst"]
 [ext_resource type="PackedScene" uid="uid://bhg8ti2lskd8w" path="res://scenes/enemies/enemy_vee.tscn" id="4_10ca3"]
@@ -15,6 +16,8 @@ point_count = 2
 [node name="LevelScene" type="Node" unique_id=1150981941]
 
 [node name="Background" parent="." unique_id=1816166616 instance=ExtResource("2_mhoea")]
+
+[node name="GameUI" parent="." unique_id=761857613 instance=ExtResource("2_dq1ac")]
 
 [node name="Player" parent="." unique_id=1253707706 instance=ExtResource("1_58fpa")]
 position = Vector2(720, 990)
